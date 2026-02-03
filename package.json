@@ -1,0 +1,28 @@
+{
+  "name": "playwright",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "playwright test ",
+    "env:test": "cross-env test_env=test npx playwright test --headed",
+    "env:prod": "cross-env test_env=production npx playwright test --headed",
+    "env:dev": "cross-env test_env=dev npx playwright test --headed",
+    "test:ci": "playwright test",
+    "ui": "playwright test --ui"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "@playwright/test": "^1.39.0",
+    "@types/node": "^20.8.6",
+    "cross-env": "^7.0.3"
+  },
+  "dependencies": {
+    "axios": "^1.5.1",
+    "dotenv": "^16.3.1",
+    "node-fetch": "^2.6.7",
+    "uuid": "^9.0.0"
+  }
+}
